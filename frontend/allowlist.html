@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShieldGuard — Allowlist</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background-color: #ffffff;   /* White background */
+      color: #1b1b1b;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #28a745;              /* Green header */
+      margin-bottom: 1rem;
+    }
+
+    .container {
+      background-color: #f0fdf4;   /* Light green container */
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+      border: 1px solid #c6f6d5;
+      box-shadow: 0 0 10px rgba(72, 187, 120, 0.2);
+    }
+
+    .add-form {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .add-form input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #c6f6d5;
+      background: #ffffff;
+      color: #1b1b1b;
+    }
+
+    .add-form button {
+      background-color: #28a745;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .add-form button:hover {
+      opacity: 0.85;
+      transform: scale(1.05);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid #c6f6d5;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #d1f7dc;
+      padding: 10px 0;
+    }
+
+    li span {
+      color: #1b1b1b;
+      font-size: 0.95rem;
+      word-break: break-all;
+    }
+
+    li button {
+      background: none;
+      border: none;
+      color: #e63946;             /* Red remove button for contrast */
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+
+    li button:hover {
+      color: #ff6b6b;
+      transform: scale(1.1);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .footer a {
+      color: #28a745;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>🛡️ ShieldGuard Allowlist</h1>
+
+  <div class="container">
+    <div class="add-form">
+      <input type="text" id="newAllowInput" placeholder="Enter domain (example.com)">
+      <button id="addAllow">+ Add</button>
+    </div>
+
+    <ul id="allowlist"></ul>
+
+    <div class="footer">
+      <a href="blacklist.html">Manage Blacklist</a> |
+      <a href="history.html">View History</a>
+    </div>
+  </div>
+
+  <script src="allowlist.js"></script>
+</body>
+</html>
