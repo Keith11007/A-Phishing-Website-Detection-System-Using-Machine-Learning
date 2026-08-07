@@ -40,9 +40,17 @@ A Random Forest classifier with approximately **200 estimators** is used for cla
 
 The model achieved a reported accuracy of approximately **96%**.
 
-> The trained model is too large to store directly on GitHub. It is available on Kaggle and can be downloaded from the link below.
+### Model and Notebook
 
-**Model and supporting files:** [Kaggle Model Repository](YOUR_KAGGLE_LINK_HERE)
+The trained model and machine-learning notebook are hosted on Kaggle because the model files are too large to store directly on GitHub.
+
+**Kaggle Collection:**  
+https://www.kaggle.com/work/collections/18931817
+
+**Kaggle Profile:**  
+https://www.kaggle.com/keith1107/
+
+Download the required model files from the Kaggle collection and place them in the `backend` directory before running the application.
 
 ## System Architecture
 
@@ -108,14 +116,14 @@ A-Phishing-Website-Detection-System-Using-Machine-Learning/
 
 ## Installation
 
-### Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Keith11007/A-Phishing-Website-Detection-System-Using-Machine-Learning.git
 cd A-Phishing-Website-Detection-System-Using-Machine-Learning
 ```
 
-### Set up the backend
+### 2. Set up the backend
 
 ```bash
 cd backend
@@ -134,21 +142,25 @@ Linux/macOS:
 source venv/bin/activate
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Download the model
+### 4. Download the model
 
-Download the trained model from Kaggle and place the required model files inside:
+Download the trained model and required files from the Kaggle collection:
+
+https://www.kaggle.com/work/collections/18931817
+
+Place the required files inside:
 
 ```text
 backend/
 ```
 
-### Run the backend
+### 5. Run the backend
 
 ```bash
 python app.py
@@ -160,13 +172,13 @@ The API will run at:
 http://localhost:5000
 ```
 
-### Install the Chrome Extension
+### 6. Install the Chrome Extension
 
 1. Open Chrome.
 2. Go to `chrome://extensions/`.
 3. Enable **Developer mode**.
 4. Select **Load unpacked**.
-5. Select the `frontend` directory.
+5. Select the project's `frontend` directory.
 
 ## How It Works
 
@@ -209,8 +221,6 @@ For a production system, the model could be enhanced with:
 
 Cybersecurity & Computer Networks
 
-GitHub: https://github.com/Keith11007
+[Kaggle Profile](https://www.kaggle.com/keith1107/)
 
-## Repository
-
-https://github.com/Keith11007/A-Phishing-Website-Detection-System-Using-Machine-Learning
+[GitHub Repository](https://github.com/Keith11007/A-Phishing-Website-Detection-System-Using-Machine-Learning)
