@@ -33,6 +33,7 @@ TF-IDF character n-grams are used to capture patterns within URLs, including:
 - Subdomains
 - Suspicious strings
 - TLD patterns
+- Subdomains
 
 ### Classification
 
@@ -44,13 +45,13 @@ The model achieved a reported accuracy of approximately **96%**.
 
 The trained model and machine-learning notebook are hosted on Kaggle because the model files are too large to store directly on GitHub.
 
-**Kaggle Collection:**  
-https://www.kaggle.com/work/collections/18931817
+**Kaggle Model:**  
+https://www.kaggle.com/models/keith1107/a-phishing-website-detection-model
 
 **Kaggle Profile:**  
 https://www.kaggle.com/keith1107/
 
-Download the required model files from the Kaggle collection and place them in the `backend` directory before running the application.
+Download the required model files from my Kaggle collection and place them in the `backend` directory before running the application.
 
 ## System Architecture
 
@@ -152,8 +153,7 @@ pip install -r requirements.txt
 
 Download the trained model and required files from the Kaggle collection:
 
-https://www.kaggle.com/work/collections/18931817
-
+https://www.kaggle.com/models/keith1107/a-phishing-website-detection-model
 Place the required files inside:
 
 ```text
@@ -191,15 +191,13 @@ http://localhost:5000
 7. Legitimate URLs are allowed to continue.
 8. Suspicious URLs trigger a warning.
 9. Detection results can be stored in the history.
+10. The user can add or remove domains from the blacklist or the allowlist database
 
 ## Limitations
 
 The current system primarily relies on URL-based features. Sophisticated phishing websites may therefore evade detection.
 
 For a production system, the model could be enhanced with:
-
-- Domain reputation
-- DNS information
 - WHOIS/domain age
 - SSL certificate analysis
 - Threat intelligence feeds
@@ -208,16 +206,14 @@ For a production system, the model could be enhanced with:
 
 ## Future Improvements
 
-- Improve model evaluation using precision, recall and F1-score.
-- Add real-time threat intelligence.
 - Implement automated model retraining.
-- Add domain and certificate analysis.
+- Add certificate analysis.
 - Improve browser protection and user interface.
 - Deploy the backend as a cloud service.
 
 ## Author
 
-**Chilton Keith**
+**Chilton Keith Simiyu**
 
 Cybersecurity & Computer Networks
 
